@@ -14,7 +14,7 @@ The dataset is the [Select Northern Hemisphere Glacier Velocity Maps Using Custo
 
 
 ## Project Website
-The project's MyST website can be accessed [here](https://ucb-stat-159-f26.github.io/final-group06/).
+The project's MyST website can be accessed [here](https://ucb-stat159-f26.github.io/final-group06/).
 
 
 ## Repository Structure
